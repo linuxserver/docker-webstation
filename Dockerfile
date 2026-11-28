@@ -202,8 +202,9 @@ RUN \
     /opt/eden && \
   rm -f \
     /opt/eden/shared/lib/libudev.so* && \
-  ln -s \
-    /opt/eden/bin/eden \
+  printf '#!/bin/sh\n# sharun drops LD_PRELOAD unless told to keep it, and the Selkies gamepad interposer rides it\nSHARUN_ALLOW_LD_PRELOAD=1 exec /opt/eden/bin/eden "$@"\n' \
+    > /usr/bin/eden && \
+  chmod +x \
     /usr/bin/eden && \
   ln -s \
     /opt/eden/dev.eden_emu.eden.svg \
