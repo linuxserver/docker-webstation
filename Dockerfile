@@ -263,7 +263,7 @@ RUN \
     | jq -er '.tag_name') && \
   curl -o \
     /tmp/xenia.app -L \
-    "https://github.com/has207/xenia-edge/releases/download/${XENIA_VERSION}/xenia_edge_linux.AppImage" && \
+    "https://github.com/has207/xenia-edge/releases/download/${XENIA_VERSION}/xenia_edge_${XENIA_VERSION}_linux.AppImage" && \
   cd /tmp && \
   chmod +x xenia.app && \
   ./xenia.app --appimage-extract && \
