@@ -361,6 +361,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **30.11.26:** - Rebase to the Selkies bundle base image.
 * **24.11.26:** - Add xbased emulator.
 * **19.11.26:** - Install Cemu, Dolphin and Eden from upstream AppImages instead of building from source, refresh desktop icons.
 * **21.08.26:** - Add Xenia Edge emulator.

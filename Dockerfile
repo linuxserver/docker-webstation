@@ -52,6 +52,7 @@ RUN \
     libusb-1.0-0 \
     libxcb-cursor0 \
     libzstd1 \
+    nginx \
     nodejs \
     p7zip-full \
     papirus-icon-theme \
