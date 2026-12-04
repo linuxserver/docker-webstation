@@ -152,7 +152,7 @@ dpkg                                                                          1.
 dunst                                                                         1.12.2-1build1                                deb                         
 e2fsprogs                                                                     1.47.2-3ubuntu4                               deb                         
 eastasianwidth                                                                0.2.0                                         npm                         
-eduke32                                                                       20261119.10670-1xtradeb1.2604.1               deb                         
+eduke32                                                                       20261126.10673-1xtradeb1.2604.1               deb                         
 eduke32-shareware-episode                                                     1.3-1xtradeb1.2604.1                          deb                         
 emacsen-common                                                                3.0.8build1                                   deb                         
 emoji-regex                                                                   8.0.0                                         npm                         
@@ -667,7 +667,7 @@ groff-base                                                                    1.
 gsettings-desktop-schemas                                                     50.0-1ubuntu2                                 deb                         
 gstreamer1.0-gl                                                               1.28.2-1ubuntu0.3                             deb                         
 gstreamer1.0-plugins-base                                                     1.28.2-1ubuntu0.3                             deb                         
-gstreamer1.0-plugins-good                                                     1.28.2-2ubuntu0.4                             deb                         
+gstreamer1.0-plugins-good                                                     1.28.2-2ubuntu0.6                             deb                         
 gstreamer1.0-x                                                                1.28.2-1ubuntu0.3                             deb                         
 gtk-update-icon-cache                                                         4.22.4+ds-0ubuntu0.2                          deb                         
 gzdoom                                                                        4.14.2                                        deb                         
@@ -1195,7 +1195,7 @@ libshout3                                                                     2.
 libsigc++-2.0-0v5                                                             2.12.1-4build1                                deb                         
 libsimpleini1t64                                                              4.22+dfsg-1ubuntu2                            deb                         
 libsixel1                                                                     1.10.5-1build1                                deb                         
-libslang2                                                                     2.3.3-5build1                                 deb                         
+libslang2                                                                     2.3.3-5ubuntu0.1                              deb                         
 libsm6                                                                        2:1.2.6-1build1                               deb                         
 libsmartcols1                                                                 2.41.3-3ubuntu2.2                             deb                         
 libsnapd-glib-2-1                                                             1.72-0ubuntu3                                 deb                         
@@ -1222,7 +1222,7 @@ libsrt1.5-gnutls                                                              1.
 libss2                                                                        1.47.2-3ubuntu4                               deb                         
 libssh-4                                                                      0.11.3-1ubuntu2.1                             deb                         
 libssh2-1t64                                                                  1.11.1-1ubuntu0.26.04.4                       deb                         
-libssl3t64                                                                    3.5.5-1ubuntu3.7                              deb                         
+libssl3t64                                                                    3.5.5-1ubuntu3.8                              deb                         
 libstartup-notification0                                                      0.12-8build1                                  deb                         
 libstdc++-15-dev                                                              15.2.0-16ubuntu1                              deb                         
 libstdc++6                                                                    16-20260322-1ubuntu1                          deb                         
@@ -1398,7 +1398,7 @@ minipass-flush                                                                1.
 minipass-pipeline                                                             1.2.4                                         npm                         
 minipass-sized                                                                1.0.3                                         npm                         
 minizlib                                                                      3.1.0                                         npm                         
-modrinth-app                                                                  0.23.5                                        deb                         
+modrinth-app                                                                  0.24.0                                        deb                         
 more-itertools                                                                10.3.0                                        python                      
 more-itertools                                                                10.8.0                                        python                      
 mount                                                                         2.41.3-3ubuntu2.2                             deb                         
@@ -1436,8 +1436,8 @@ oauthlib                                                                      3.
 ocl-icd-libopencl1                                                            2.3.4-1                                       deb                         
 openbox                                                                       3.6.1-12ubuntu3                               deb                         
 openssh-client                                                                1:10.2p1-2ubuntu3.8                           deb                         
-openssl                                                                       3.5.5-1ubuntu3.7                              deb                         
-openssl-provider-legacy                                                       3.5.5-1ubuntu3.7                              deb                         
+openssl                                                                       3.5.5-1ubuntu3.8                              deb                         
+openssl-provider-legacy                                                       3.5.5-1ubuntu3.8                              deb                         
 opentelemetry-api                                                             1.45.2                                        python                      
 p-map                                                                         7.0.4                                         npm                         
 p11-kit                                                                       0.26.2-2                                      deb                         
@@ -1544,7 +1544,7 @@ python3.14                                                                    3.
 python3.14-minimal                                                            3.14.4-1ubuntu0.2                             deb                         
 python3.14-venv                                                               3.14.4-1ubuntu0.2                             deb                         
 pyyaml                                                                        6.0.4                                         python                      
-qemu-utils                                                                    1:10.2.1+ds-1ubuntu3.3                        deb                         
+qemu-utils                                                                    1:10.2.1+ds-1ubuntu3.4                        deb                         
 qrcode-terminal                                                               0.12.0                                        npm                         
 qt6-wayland                                                                   6.10.2-4                                      deb                         
 read                                                                          4.1.0                                         npm                         
@@ -1626,7 +1626,7 @@ typing-inspection                                                             0.
 tzdata                                                                        2026f-0ubuntu0.26.04.1                        deb                         
 ubuntu-helper-virt-hwe                                                        1:10.2.1+ds-1ubuntu4.4                        deb                         
 ubuntu-keyring                                                                2023.11.28.1build1                            deb                         
-ubuntu-virt                                                                   1:10.2.1+ds-1ubuntu3.3                        deb                         
+ubuntu-virt                                                                   1:10.2.1+ds-1ubuntu3.4                        deb                         
 udev                                                                          259.9-0ubuntu0.1                              deb                         
 unique-filename                                                               4.0.0                                         npm                         
 unique-slug                                                                   5.0.0                                         npm                         
@@ -1646,7 +1646,7 @@ walk-up-path                                                                  3.
 watchdog                                                                      7.1.1                                         python                      
 watchfiles                                                                    1.3.0                                         python                      
 websockets                                                                    17.4                                          python                      
-webstation-broker                                                             0.15.3                                        python                      
+webstation-broker                                                             0.16.0                                        python                      
 wheel                                                                         0.45.1                                        python                      
 wheel                                                                         0.46.3                                        python                      
 which                                                                         2.0.2                                         npm                         
