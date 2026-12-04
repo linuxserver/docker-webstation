@@ -8,7 +8,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE="Webstation" \
-    NO_FULL=true \
     PIXELFLUX_WAYLAND=true \
     SELKIES_DESKTOP=true \
     DOOMWADDIR="/config"
