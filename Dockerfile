@@ -8,7 +8,6 @@ LABEL build_version="Linuxserver.io version:- ${VERSION} Build-date:- ${BUILD_DA
 LABEL maintainer="thelamer"
 
 ENV TITLE="Webstation" \
-    NO_FULL=true \
     SELKIES_RATE_CONTROL_MODE="cbr,crf" \
     SELKIES_USE_PAINT_OVER_QUALITY=true \
     PIXELFLUX_WAYLAND=true \
@@ -52,6 +51,7 @@ RUN \
     libusb-1.0-0 \
     libxcb-cursor0 \
     libzstd1 \
+    nginx \
     nodejs \
     p7zip-full \
     papirus-icon-theme \

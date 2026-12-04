@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# selkies-session
 
 # Default files
 mkdir -p "${HOME}"/Desktop
@@ -43,15 +44,4 @@ monitor_shadps4_no_fuse() {
 }
 
 monitor_shadps4_no_fuse &
-
-# Start DE
-export PATH=$PATH:/usr/games
-if [ "${SELKIES_DESKTOP,,}" == "true" ]; then
-  exec dbus-launch --exit-with-session /usr/bin/openbox-session > /dev/null 2>&1 &
-  OPENBOX_PID=$!
-  sleep 1
-  selkies-desktop
-  kill $OPENBOX_PID
-else
-  exec dbus-launch --exit-with-session /usr/bin/openbox-session > /dev/null 2>&1
-fi
+exec sleep infinity
