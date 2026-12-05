@@ -86,6 +86,7 @@ init_diagram: |
   "webstation:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "05.12.26:", desc: "Fix DuckStation failing to start from the extracted AppImage."}
   - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "24.11.26:", desc: "Add xbased emulator."}
   - {date: "19.11.26:", desc: "Install Cemu, Dolphin and Eden from upstream AppImages instead of building from source, refresh desktop icons."}

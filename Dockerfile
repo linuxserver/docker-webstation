@@ -172,9 +172,6 @@ RUN \
   mv \
     squashfs-root \
     /opt/duckstation && \
-  ln -s \
-    /opt/duckstation/AppRun \
-    /usr/bin/duckstation-qt && \
   echo "**** install eden ****" && \
   mkdir /tmp/eden && \
   EDEN_URL=$(curl -sX GET "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases/latest" \
@@ -399,6 +396,25 @@ RUN \
 # add local files
 COPY /root /
 COPY /root/defaults/desktop/ /usr/share/applications/
+
+RUN \
+  echo "**** build duckstation fuse shim ****" && \
+  apt-get update && \
+  apt-get install --no-install-recommends -y \
+    gcc \
+    libc6-dev && \
+  gcc -O2 -shared -fPIC \
+    -o /usr/local/lib/duckstation-fakefuse.so \
+    /usr/local/src/duckstation-fakefuse.c && \
+  echo "**** cleanup ****" && \
+  apt-get purge -y --autoremove \
+    gcc \
+    libc6-dev && \
+  apt-get autoclean && \
+  rm -rf \
+    /tmp/* \
+    /var/lib/apt/lists/* \
+    /var/tmp/*
 
 # ports and volumes
 EXPOSE 3001
