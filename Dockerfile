@@ -344,7 +344,7 @@ RUN \
   mkdir /tmp/esde && \
   curl -o \
     /tmp/esde/esde.app -L \
-    "https://gitlab.com/es-de/emulationstation-de/-/package_files/288156961/download" && \
+    "https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage" && \
   cd /tmp/esde && \
   chmod +x esde.app && \
   ./esde.app --appimage-extract && \
